@@ -1,6 +1,8 @@
 # How to Guide and Verify your Tirion sessions with Sonar Vortex
 
-Author: [Taylor Luttrell-Williams](mailto:taylor.luttrell-williams@sonarsource.com)
+> Last updated: December 2026
+>
+> The observed output reflects its recorded environment and may differ by release. Check the current documentation before using these instructions in a live environment.
 
 Use [Sonar Vortex](https://www.sonarsource.com/products/sonar-vortex/) Guide to understand a project before editing it, then use Verify to check what the model writes. In this guide, Tirion works within a clone of the [aws-cli](https://github.com/aws/aws-cli) project analyzed on [SonarQube Cloud](https://www.sonarsource.com/products/sonarqube/cloud/) and generates an S3 upload helper that names a bucket (but doesn’t check who owns it). You’ll follow the finding from the first upload call through its fix and subsequent verification.
 
